@@ -11,7 +11,7 @@ abstract interface class TranslationsLocalDataSource {
 
   /// Gets a translation from the local database.
   ///
-  /// The [hash] parameter is the hash of the original text.
+  /// The [md5Hash] parameter is the hash of the original text.
   /// The [translatedLangCode] parameter is the language code of the translated text.
   Future<Translation?> getTranslation(String md5Hash, SolvroLocale translatedLangCode);
 

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'translation_request.dart';
@@ -9,6 +9,7 @@ part of 'translation_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TranslationRequestCopyWith<TranslationRequest> get copyWith => _$TranslationReq
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationRequest&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
+  final _this = this as TranslationRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationRequest&&(identical(other.originalText, _this.originalText) || other.originalText == _this.originalText)&&(identical(other.originalLanguageCode, _this.originalLanguageCode) || other.originalLanguageCode == _this.originalLanguageCode)&&(identical(other.translatedLanguageCode, _this.translatedLanguageCode) || other.translatedLanguageCode == _this.translatedLanguageCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,originalText,originalLanguageCode,translatedLanguageCode);
+int get hashCode {
+  final _this = this as TranslationRequest;
+  return Object.hash(runtimeType,_this.originalText,_this.originalLanguageCode,_this.translatedLanguageCode);
+}
 
 @override
 String toString() {
-  return 'TranslationRequest(originalText: $originalText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
+  final _this = this as TranslationRequest;
+  return 'TranslationRequest(originalText: ${_this.originalText}, originalLanguageCode: ${_this.originalLanguageCode}, translatedLanguageCode: ${_this.translatedLanguageCode})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TranslationRequestCopyWithImpl<$Res>
 /// Create a copy of TranslationRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? originalText = null,Object? originalLanguageCode = null,Object? translatedLanguageCode = null,}) {
-  return _then(_self.copyWith(
+  return _then(TranslationRequest(
 originalText: null == originalText ? _self.originalText : originalText // ignore: cast_nullable_to_non_nullable
 as String,originalLanguageCode: null == originalLanguageCode ? _self.originalLanguageCode : originalLanguageCode // ignore: cast_nullable_to_non_nullable
 as String,translatedLanguageCode: null == translatedLanguageCode ? _self.translatedLanguageCode : translatedLanguageCode // ignore: cast_nullable_to_non_nullable
@@ -231,16 +237,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationRequest&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationRequest&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,originalText,originalLanguageCode,translatedLanguageCode);
+int get hashCode {
+    return Object.hash(runtimeType,originalText,originalLanguageCode,translatedLanguageCode);
+}
 
 @override
 String toString() {
-  return 'TranslationRequest(originalText: $originalText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
+    return 'TranslationRequest(originalText: $originalText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
 }
 
 
