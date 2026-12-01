@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'translation_batch_request.dart';
@@ -9,6 +9,7 @@ part of 'translation_batch_request.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $TranslationBatchRequestCopyWith<TranslationBatchRequest> get copyWith => _$Tran
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationBatchRequest&&const DeepCollectionEquality().equals(other.texts, texts)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
+  final _this = this as TranslationBatchRequest;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationBatchRequest&&const DeepCollectionEquality().equals(other.texts, _this.texts)&&(identical(other.originalLanguageCode, _this.originalLanguageCode) || other.originalLanguageCode == _this.originalLanguageCode)&&(identical(other.translatedLanguageCode, _this.translatedLanguageCode) || other.translatedLanguageCode == _this.translatedLanguageCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(texts),originalLanguageCode,translatedLanguageCode);
+int get hashCode {
+  final _this = this as TranslationBatchRequest;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.texts),_this.originalLanguageCode,_this.translatedLanguageCode);
+}
 
 @override
 String toString() {
-  return 'TranslationBatchRequest(texts: $texts, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
+  final _this = this as TranslationBatchRequest;
+  return 'TranslationBatchRequest(texts: ${_this.texts}, originalLanguageCode: ${_this.originalLanguageCode}, translatedLanguageCode: ${_this.translatedLanguageCode})';
 }
 
 
@@ -66,7 +72,7 @@ class _$TranslationBatchRequestCopyWithImpl<$Res>
 /// Create a copy of TranslationBatchRequest
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? texts = null,Object? originalLanguageCode = null,Object? translatedLanguageCode = null,}) {
-  return _then(_self.copyWith(
+  return _then(TranslationBatchRequest(
 texts: null == texts ? _self.texts : texts // ignore: cast_nullable_to_non_nullable
 as List<String>,originalLanguageCode: null == originalLanguageCode ? _self.originalLanguageCode : originalLanguageCode // ignore: cast_nullable_to_non_nullable
 as String,translatedLanguageCode: null == translatedLanguageCode ? _self.translatedLanguageCode : translatedLanguageCode // ignore: cast_nullable_to_non_nullable
@@ -211,7 +217,7 @@ return $default(_that.texts,_that.originalLanguageCode,_that.translatedLanguageC
 @JsonSerializable()
 
 class _TranslationBatchRequest implements TranslationBatchRequest {
-  const _TranslationBatchRequest({required final  List<String> texts, required this.originalLanguageCode, required this.translatedLanguageCode}): _texts = texts;
+  const _TranslationBatchRequest({required  List<String> texts, required this.originalLanguageCode, required this.translatedLanguageCode}): _texts = texts;
   factory _TranslationBatchRequest.fromJson(Map<String, dynamic> json) => _$TranslationBatchRequestFromJson(json);
 
  final  List<String> _texts;
@@ -237,16 +243,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationBatchRequest&&const DeepCollectionEquality().equals(other._texts, _texts)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationBatchRequest&&const DeepCollectionEquality().equals(other.texts, _texts)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_texts),originalLanguageCode,translatedLanguageCode);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_texts),originalLanguageCode,translatedLanguageCode);
+}
 
 @override
 String toString() {
-  return 'TranslationBatchRequest(texts: $texts, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
+    return 'TranslationBatchRequest(texts: $texts, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode)';
 }
 
 

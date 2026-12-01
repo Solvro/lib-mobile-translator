@@ -26,7 +26,7 @@ abstract class LocalTranslatableManager<Local extends TranslationResults, Remote
   /// Creates a new instance of [LocalTranslatableManager].
   const LocalTranslatableManager();
 
-  /// Retrieves a translation from local storage based on [hash] and [locale].
+  /// Retrieves a translation from local storage based on [md5Hash] and [locale].
   ///
   /// Returns a Future containing the translation results if found, otherwise null.
   Future<Local?> getTranslation(String md5Hash, SolvroLocale locale);

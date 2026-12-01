@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'translation_batch_response.dart';
@@ -9,6 +9,7 @@ part of 'translation_batch_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $BatchTranslationResultCopyWith<BatchTranslationResult> get copyWith => _$BatchT
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BatchTranslationResult&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.success, success) || other.success == success)&&(identical(other.error, error) || other.error == error));
+  final _this = this as BatchTranslationResult;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BatchTranslationResult&&(identical(other.originalText, _this.originalText) || other.originalText == _this.originalText)&&(identical(other.translation, _this.translation) || other.translation == _this.translation)&&(identical(other.success, _this.success) || other.success == _this.success)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,originalText,translation,success,error);
+int get hashCode {
+  final _this = this as BatchTranslationResult;
+  return Object.hash(runtimeType,_this.originalText,_this.translation,_this.success,_this.error);
+}
 
 @override
 String toString() {
-  return 'BatchTranslationResult(originalText: $originalText, translation: $translation, success: $success, error: $error)';
+  final _this = this as BatchTranslationResult;
+  return 'BatchTranslationResult(originalText: ${_this.originalText}, translation: ${_this.translation}, success: ${_this.success}, error: ${_this.error})';
 }
 
 
@@ -66,7 +72,7 @@ class _$BatchTranslationResultCopyWithImpl<$Res>
 /// Create a copy of BatchTranslationResult
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? originalText = null,Object? translation = freezed,Object? success = null,Object? error = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(BatchTranslationResult(
 originalText: null == originalText ? _self.originalText : originalText // ignore: cast_nullable_to_non_nullable
 as String,translation: freezed == translation ? _self.translation : translation // ignore: cast_nullable_to_non_nullable
 as BatchTranslationItem?,success: null == success ? _self.success : success // ignore: cast_nullable_to_non_nullable
@@ -245,16 +251,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BatchTranslationResult&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.success, success) || other.success == success)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BatchTranslationResult&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translation, translation) || other.translation == translation)&&(identical(other.success, success) || other.success == success)&&(identical(other.error, error) || other.error == error));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,originalText,translation,success,error);
+int get hashCode {
+    return Object.hash(runtimeType,originalText,translation,success,error);
+}
 
 @override
 String toString() {
-  return 'BatchTranslationResult(originalText: $originalText, translation: $translation, success: $success, error: $error)';
+    return 'BatchTranslationResult(originalText: $originalText, translation: $translation, success: $success, error: $error)';
 }
 
 
@@ -324,16 +332,21 @@ $BatchTranslationItemCopyWith<BatchTranslationItem> get copyWith => _$BatchTrans
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is BatchTranslationItem&&(identical(other.hash, hash) || other.hash == hash)&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translatedText, translatedText) || other.translatedText == translatedText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode)&&(identical(other.isApproved, isApproved) || other.isApproved == isApproved)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as BatchTranslationItem;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BatchTranslationItem&&(identical(other.hash, _this.hash) || other.hash == _this.hash)&&(identical(other.originalText, _this.originalText) || other.originalText == _this.originalText)&&(identical(other.translatedText, _this.translatedText) || other.translatedText == _this.translatedText)&&(identical(other.originalLanguageCode, _this.originalLanguageCode) || other.originalLanguageCode == _this.originalLanguageCode)&&(identical(other.translatedLanguageCode, _this.translatedLanguageCode) || other.translatedLanguageCode == _this.translatedLanguageCode)&&(identical(other.isApproved, _this.isApproved) || other.isApproved == _this.isApproved)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,hash,originalText,translatedText,originalLanguageCode,translatedLanguageCode,isApproved,createdAt,updatedAt);
+int get hashCode {
+  final _this = this as BatchTranslationItem;
+  return Object.hash(runtimeType,_this.hash,_this.originalText,_this.translatedText,_this.originalLanguageCode,_this.translatedLanguageCode,_this.isApproved,_this.createdAt,_this.updatedAt);
+}
 
 @override
 String toString() {
-  return 'BatchTranslationItem(hash: $hash, originalText: $originalText, translatedText: $translatedText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode, isApproved: $isApproved, createdAt: $createdAt, updatedAt: $updatedAt)';
+  final _this = this as BatchTranslationItem;
+  return 'BatchTranslationItem(hash: ${_this.hash}, originalText: ${_this.originalText}, translatedText: ${_this.translatedText}, originalLanguageCode: ${_this.originalLanguageCode}, translatedLanguageCode: ${_this.translatedLanguageCode}, isApproved: ${_this.isApproved}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -362,7 +375,7 @@ class _$BatchTranslationItemCopyWithImpl<$Res>
 /// Create a copy of BatchTranslationItem
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? hash = null,Object? originalText = null,Object? translatedText = null,Object? originalLanguageCode = null,Object? translatedLanguageCode = null,Object? isApproved = null,Object? createdAt = null,Object? updatedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(BatchTranslationItem(
 hash: null == hash ? _self.hash : hash // ignore: cast_nullable_to_non_nullable
 as String,originalText: null == originalText ? _self.originalText : originalText // ignore: cast_nullable_to_non_nullable
 as String,translatedText: null == translatedText ? _self.translatedText : translatedText // ignore: cast_nullable_to_non_nullable
@@ -537,16 +550,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BatchTranslationItem&&(identical(other.hash, hash) || other.hash == hash)&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translatedText, translatedText) || other.translatedText == translatedText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode)&&(identical(other.isApproved, isApproved) || other.isApproved == isApproved)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _BatchTranslationItem&&(identical(other.hash, hash) || other.hash == hash)&&(identical(other.originalText, originalText) || other.originalText == originalText)&&(identical(other.translatedText, translatedText) || other.translatedText == translatedText)&&(identical(other.originalLanguageCode, originalLanguageCode) || other.originalLanguageCode == originalLanguageCode)&&(identical(other.translatedLanguageCode, translatedLanguageCode) || other.translatedLanguageCode == translatedLanguageCode)&&(identical(other.isApproved, isApproved) || other.isApproved == isApproved)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,hash,originalText,translatedText,originalLanguageCode,translatedLanguageCode,isApproved,createdAt,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,hash,originalText,translatedText,originalLanguageCode,translatedLanguageCode,isApproved,createdAt,updatedAt);
+}
 
 @override
 String toString() {
-  return 'BatchTranslationItem(hash: $hash, originalText: $originalText, translatedText: $translatedText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode, isApproved: $isApproved, createdAt: $createdAt, updatedAt: $updatedAt)';
+    return 'BatchTranslationItem(hash: $hash, originalText: $originalText, translatedText: $translatedText, originalLanguageCode: $originalLanguageCode, translatedLanguageCode: $translatedLanguageCode, isApproved: $isApproved, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -608,16 +623,21 @@ $TranslationBatchResponseCopyWith<TranslationBatchResponse> get copyWith => _$Tr
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationBatchResponse&&const DeepCollectionEquality().equals(other.translations, translations)&&(identical(other.total, total) || other.total == total)&&(identical(other.successful, successful) || other.successful == successful)&&(identical(other.failed, failed) || other.failed == failed));
+  final _this = this as TranslationBatchResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TranslationBatchResponse&&const DeepCollectionEquality().equals(other.translations, _this.translations)&&(identical(other.total, _this.total) || other.total == _this.total)&&(identical(other.successful, _this.successful) || other.successful == _this.successful)&&(identical(other.failed, _this.failed) || other.failed == _this.failed));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(translations),total,successful,failed);
+int get hashCode {
+  final _this = this as TranslationBatchResponse;
+  return Object.hash(runtimeType,const DeepCollectionEquality().hash(_this.translations),_this.total,_this.successful,_this.failed);
+}
 
 @override
 String toString() {
-  return 'TranslationBatchResponse(translations: $translations, total: $total, successful: $successful, failed: $failed)';
+  final _this = this as TranslationBatchResponse;
+  return 'TranslationBatchResponse(translations: ${_this.translations}, total: ${_this.total}, successful: ${_this.successful}, failed: ${_this.failed})';
 }
 
 
@@ -646,7 +666,7 @@ class _$TranslationBatchResponseCopyWithImpl<$Res>
 /// Create a copy of TranslationBatchResponse
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? translations = null,Object? total = null,Object? successful = null,Object? failed = null,}) {
-  return _then(_self.copyWith(
+  return _then(TranslationBatchResponse(
 translations: null == translations ? _self.translations : translations // ignore: cast_nullable_to_non_nullable
 as List<BatchTranslationResult>,total: null == total ? _self.total : total // ignore: cast_nullable_to_non_nullable
 as int,successful: null == successful ? _self.successful : successful // ignore: cast_nullable_to_non_nullable
@@ -792,7 +812,7 @@ return $default(_that.translations,_that.total,_that.successful,_that.failed);ca
 @JsonSerializable()
 
 class _TranslationBatchResponse implements TranslationBatchResponse {
-  const _TranslationBatchResponse({required final  List<BatchTranslationResult> translations, required this.total, required this.successful, required this.failed}): _translations = translations;
+  const _TranslationBatchResponse({required  List<BatchTranslationResult> translations, required this.total, required this.successful, required this.failed}): _translations = translations;
   factory _TranslationBatchResponse.fromJson(Map<String, dynamic> json) => _$TranslationBatchResponseFromJson(json);
 
  final  List<BatchTranslationResult> _translations;
@@ -819,16 +839,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationBatchResponse&&const DeepCollectionEquality().equals(other._translations, _translations)&&(identical(other.total, total) || other.total == total)&&(identical(other.successful, successful) || other.successful == successful)&&(identical(other.failed, failed) || other.failed == failed));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TranslationBatchResponse&&const DeepCollectionEquality().equals(other.translations, _translations)&&(identical(other.total, total) || other.total == total)&&(identical(other.successful, successful) || other.successful == successful)&&(identical(other.failed, failed) || other.failed == failed));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_translations),total,successful,failed);
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_translations),total,successful,failed);
+}
 
 @override
 String toString() {
-  return 'TranslationBatchResponse(translations: $translations, total: $total, successful: $successful, failed: $failed)';
+    return 'TranslationBatchResponse(translations: $translations, total: $total, successful: $successful, failed: $failed)';
 }
 
 

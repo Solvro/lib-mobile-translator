@@ -1,3 +1,7 @@
+## 0.12.0
+
+- bump `solvro_config` to `^1.10.0` (analyzer 13–14, plugins load on Dart 3.14)
+
 ## 0.11.1-dev
 
 - bump `solvro_config` to `1.8.2-dev.1`

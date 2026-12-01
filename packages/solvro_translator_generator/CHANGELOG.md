@@ -1,3 +1,8 @@
+## 0.12.0
+
+- support `analyzer` 13 and 14 (required by Dart 3.14 analysis server plugins and current codegen)
+- bump `solvro_config` to `^1.10.0`
+
 ## 0.11.1-dev
 
 - bump `solvro_config` to `1.8.2-dev.1`

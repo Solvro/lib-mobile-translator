@@ -1,3 +1,9 @@
+## 0.12.0
+
+- bump `freezed` to `^4.0.1`, `drift` to `^2.35.4`, `drift_dev` to `^2.35.3`, `build_runner` to `^2.16.2`
+- regenerate freezed/drift code
+- bump `solvro_config` to `^1.10.0`
+
 ## 0.11.1-dev
 
 - bump `solvro_config` to `1.8.2-dev.1`
